@@ -1,4 +1,4 @@
-## master / unreleased
+## 1.12.0 / 2026-12-29
 
 ### BREAKING CHANGES
 
