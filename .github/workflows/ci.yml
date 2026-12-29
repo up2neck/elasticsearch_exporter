@@ -50,12 +50,8 @@ jobs:
     steps:
       - uses: prometheus/promci/publish_main@872d318d090d73df349cb6ed90aadd072ca478f7 # v0.10.0
         with:
-          docker_hub_organization: prometheuscommunity
-          docker_hub_password: ${{ secrets.docker_hub_password }}
-          ghcr_io_organization: prometheus-community
+          ghcr_io_organization: up2neck
           ghcr_io_password: ${{ github.token }}
-          quay_io_organization: prometheuscommunity
-          quay_io_password: ${{ secrets.quay_io_password }}
 
   publish_release:
     name: Publish release artefacts
@@ -69,10 +65,6 @@ jobs:
     steps:
       - uses: prometheus/promci/publish_release@872d318d090d73df349cb6ed90aadd072ca478f7 # v0.10.0
         with:
-          docker_hub_organization: prometheuscommunity
-          docker_hub_password: ${{ secrets.docker_hub_password }}
-          ghcr_io_organization: prometheus-community
+          ghcr_io_organization: up2neck
           ghcr_io_password: ${{ github.token }}
-          quay_io_organization: prometheuscommunity
-          quay_io_password: ${{ secrets.quay_io_password }}
           github_token: ${{ github.token }}
